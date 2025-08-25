@@ -1,0 +1,27 @@
+﻿@model CreateUserVM
+
+
+<div class="card">
+    <div class="card-header" style="background-color:#ffc107; color:white">
+        Create Employee
+    </div>
+    <div class="card-body">
+        <form enctype="multipart/form-data" asp-action="Create" asp-controller="User">
+         
+            <div class="mb-3">
+                <label for="Name" class="form-label">Name</label>
+                <input type="text" asp-for="Name" class="form-control" id="Name" aria-describedby="emailHelp">
+            </div>
+            <div class="mb-3">
+                <label for="Age" class="form-label">Age</label>
+                <input type="text" asp-for="Age" class="form-control" id="Age" aria-describedby="emailHelp">
+            </div>
+            <div class="mb-3">
+                <label for="PersonalImag" class="form-label">Personal Imag</label>
+                <input type="file" asp-for="PersonalImag" class="form-control" id="PersonalImag" aria-describedby="emailHelp">
+            </div>
+           
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+</div>

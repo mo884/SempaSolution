@@ -1,0 +1,21 @@
+﻿@model List<GetAllUserVM>
+
+    @foreach(var item in Model)
+{
+    <div class="card" style="width: 18rem;">
+        @if (@item.ImagePath != null)
+        {
+            <img src="~/Files/@item.ImagePath" class="card-img-top" alt="...">
+        }
+        else
+        {
+            <img src="~/Files/@item.ImagePath" class="card-img-top" alt="...">
+
+        }
+        <div class="card-body">
+            <h5 class="card-title">@item.Name</h5>
+           
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+    </div>
+}
